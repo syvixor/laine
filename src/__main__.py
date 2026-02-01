@@ -1,15 +1,15 @@
 import os
 import io
 import time
+import json
+import html
 import zipfile
 import tempfile
 import requests
-import json
-import html
-from PIL import Image
-from bs4 import BeautifulSoup
-from tqdm import tqdm
 import questionary
+from PIL import Image
+from tqdm import tqdm
+from bs4 import BeautifulSoup
 
 # ╔══════════════════════════════════════════════════════════════╗
 # ║                         COOKIE CLASS                         ║
@@ -251,6 +251,10 @@ def main():
         "Flat Hero's": {
             "base_url": "https://viewer.heros-web.com/episode/",
             "referer": "https://viewer.heros-web.com"
+        },
+        "Ichicomi": {
+            "base_url": "https://ichicomi.com/episode/",
+            "referer": "https://ichicomi.com"
         },
         "Kuragebunch": {
             "base_url": "https://kuragebunch.com/episode/",
