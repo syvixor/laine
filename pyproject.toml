@@ -1,0 +1,38 @@
+[project]
+name = "laine"
+version = "0.2.0"
+description = "command-line tool to deobfuscate & download manga chapters from multiple official Japanese providers."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "syvixor", email = "syvixor@proton.me" }
+]
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+    "pillow",
+    "tqdm",
+    "lxml",
+    "questionary",
+    "prompt_toolkit"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console"
+]
+
+[project.urls]
+Homepage = "https://github.com/syvixor/laine"
+
+[project.scripts]
+laine = "src.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
